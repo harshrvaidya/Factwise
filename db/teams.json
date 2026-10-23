@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1a1550f9-5497-410b-84ec-90d246772089",
+    "name": "backend",
+    "description": "Backend team",
+    "admin": "03f94614-6fff-4ec0-b0c3-8c259ba04be9",
+    "creation_time": "2026-10-23T12:10:02.548338"
+  },
+  {
+    "id": "4abd445b-5289-4796-b5f0-caf1d067b32c",
+    "name": "team1",
+    "description": "Team 1",
+    "admin": "a9bb8d86-489f-477b-b367-77fdd64eb720",
+    "creation_time": "2026-10-23T12:11:30.228526"
+  },
+  {
+    "id": "ef5ebce1-8605-4b21-9f26-e5d2d73798a8",
+    "name": "team-edge",
+    "description": "Team edge",
+    "admin": "8ae0f781-d68e-40cb-982c-bae88c6b71f3",
+    "creation_time": "2026-10-23T12:12:56.017069"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "03f94614-6fff-4ec0-b0c3-8c259ba04be9",
+    "name": "john",
+    "display_name": "John Updated",
+    "creation_time": "2026-10-23T12:10:02.507398"
+  },
+  {
+    "id": "ccfc5a20-75a6-4200-afa9-da4a4bec99d4",
+    "name": "jane",
+    "display_name": "Jane Smith",
+    "creation_time": "2026-10-23T12:10:02.522492"
+  },
+  {
+    "id": "a9bb8d86-489f-477b-b367-77fdd64eb720",
+    "name": "testuser",
+    "display_name": "Test User",
+    "creation_time": "2026-10-23T12:11:30.216922"
+  },
+  {
+    "id": "8ae0f781-d68e-40cb-982c-bae88c6b71f3",
+    "name": "testuser2",
+    "display_name": "Test User 2",
+    "creation_time": "2026-10-23T12:12:55.996025"
+  },
+  {
+    "id": "97275370-3fd8-489b-87ab-edaab36710ec",
+    "name": "outsider2",
+    "display_name": "Outsider 2",
+    "creation_time": "2026-10-23T12:12:56.163202"
+  }
+]

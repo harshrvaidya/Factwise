@@ -1,0 +1,37 @@
+============================================================
+BOARD EXPORT: sprint-1
+============================================================
+
+Board ID: c8567946-632d-49a6-bd11-c37a97fe59e7
+Description: First sprint
+Team ID: 1a1550f9-5497-410b-84ec-90d246772089
+Status: CLOSED
+Created: 2026-10-23T12:10:02.582290
+Closed: 2026-10-23T12:10:02.660493
+
+------------------------------------------------------------
+TASKS
+------------------------------------------------------------
+
+Task #1
+  ID: 167136f8-98ea-48d4-ad89-c08fefdbb41a
+  Title: task-1
+  Description: First task
+  Assigned To: john (03f94614-6fff-4ec0-b0c3-8c259ba04be9)
+  Status: COMPLETE
+  Created: 2026-10-23T12:10:02.596402
+
+Task #2
+  ID: ace03dac-29c6-4afd-9774-a5779175596b
+  Title: task-2
+  Description: Second task
+  Assigned To: jane (ccfc5a20-75a6-4200-afa9-da4a4bec99d4)
+  Status: COMPLETE
+  Created: 2026-10-23T12:10:02.631872
+
+============================================================
+Total Tasks: 2
+  OPEN: 0
+  IN_PROGRESS: 0
+  COMPLETE: 2
+============================================================

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "167136f8-98ea-48d4-ad89-c08fefdbb41a",
+    "title": "task-1",
+    "description": "First task",
+    "user_id": "03f94614-6fff-4ec0-b0c3-8c259ba04be9",
+    "board_id": "c8567946-632d-49a6-bd11-c37a97fe59e7",
+    "creation_time": "2026-10-23T12:10:02.596402",
+    "status": "COMPLETE"
+  },
+  {
+    "id": "ace03dac-29c6-4afd-9774-a5779175596b",
+    "title": "task-2",
+    "description": "Second task",
+    "user_id": "ccfc5a20-75a6-4200-afa9-da4a4bec99d4",
+    "board_id": "c8567946-632d-49a6-bd11-c37a97fe59e7",
+    "creation_time": "2026-10-23T12:10:02.631872",
+    "status": "COMPLETE"
+  },
+  {
+    "id": "d73988cc-8476-4b5e-a561-77590980b0b1",
+    "title": "task1",
+    "description": "Task 1",
+    "user_id": "a9bb8d86-489f-477b-b367-77fdd64eb720",
+    "board_id": "7bdd7c46-3ee4-43cf-a314-65a01f5c52fb",
+    "creation_time": "2026-10-23T12:11:30.260208",
+    "status": "OPEN"
+  },
+  {
+    "id": "2a7c82e5-60f6-4890-a4aa-f6439b9423a1",
+    "title": "task-incomplete",
+    "description": "Incomplete task",
+    "user_id": "a9bb8d86-489f-477b-b367-77fdd64eb720",
+    "board_id": "0bcf403e-acfd-4abf-99fb-18d36f0f2313",
+    "creation_time": "2026-10-23T12:11:30.285113",
+    "status": "OPEN"
+  },
+  {
+    "id": "a0b2e592-a965-4658-bc02-acd91709aaba",
+    "title": "task-edge",
+    "description": "Task edge",
+    "user_id": "8ae0f781-d68e-40cb-982c-bae88c6b71f3",
+    "board_id": "7a443421-73c8-4b50-90f7-69840a4b1acb",
+    "creation_time": "2026-10-23T12:12:56.064694",
+    "status": "COMPLETE"
+  },
+  {
+    "id": "c8a93e83-43c6-4d1c-878f-fef767f0fd74",
+    "title": "task-incomplete",
+    "description": "Incomplete task",
+    "user_id": "8ae0f781-d68e-40cb-982c-bae88c6b71f3",
+    "board_id": "e13d2420-4dbc-4bf8-b736-50d4e0b079f4",
+    "creation_time": "2026-10-23T12:12:56.103290",
+    "status": "OPEN"
+  },
+  {
+    "id": "a6acc345-b59b-4827-bb10-c4b5d5ef0d8e",
+    "title": "valid-task",
+    "description": "Valid task",
+    "user_id": "8ae0f781-d68e-40cb-982c-bae88c6b71f3",
+    "board_id": "e13d2420-4dbc-4bf8-b736-50d4e0b079f4",
+    "creation_time": "2026-10-23T12:12:56.165800",
+    "status": "OPEN"
+  }
+]

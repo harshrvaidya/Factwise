@@ -1,0 +1,47 @@
+[
+  {
+    "id": "c8567946-632d-49a6-bd11-c37a97fe59e7",
+    "name": "sprint-1",
+    "description": "First sprint",
+    "team_id": "1a1550f9-5497-410b-84ec-90d246772089",
+    "creation_time": "2026-10-23T12:10:02.582290",
+    "status": "CLOSED",
+    "end_time": "2026-10-23T12:10:02.660493"
+  },
+  {
+    "id": "7bdd7c46-3ee4-43cf-a314-65a01f5c52fb",
+    "name": "board1",
+    "description": "Board 1",
+    "team_id": "4abd445b-5289-4796-b5f0-caf1d067b32c",
+    "creation_time": "2026-10-23T12:11:30.237555",
+    "status": "OPEN",
+    "end_time": null
+  },
+  {
+    "id": "0bcf403e-acfd-4abf-99fb-18d36f0f2313",
+    "name": "board2",
+    "description": "Board 2",
+    "team_id": "4abd445b-5289-4796-b5f0-caf1d067b32c",
+    "creation_time": "2026-10-23T12:11:30.269156",
+    "status": "OPEN",
+    "end_time": null
+  },
+  {
+    "id": "7a443421-73c8-4b50-90f7-69840a4b1acb",
+    "name": "board-edge",
+    "description": "Board edge",
+    "team_id": "ef5ebce1-8605-4b21-9f26-e5d2d73798a8",
+    "creation_time": "2026-10-23T12:12:56.031175",
+    "status": "CLOSED",
+    "end_time": "2026-10-23T12:12:56.144772"
+  },
+  {
+    "id": "e13d2420-4dbc-4bf8-b736-50d4e0b079f4",
+    "name": "board-edge2",
+    "description": "Board edge 2",
+    "team_id": "ef5ebce1-8605-4b21-9f26-e5d2d73798a8",
+    "creation_time": "2026-10-23T12:12:56.083212",
+    "status": "OPEN",
+    "end_time": null
+  }
+]
